@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Mohd Maaz 👋</h1>
+<h1 align="center">Hi there, I'm Mohammad Maaz 👋</h1>
 
 <h3 align="center">🤖 Aspiring AI/ML Engineer & Data Scientist | MCA Final Year @ IGNOU | India 🇮🇳</h3>
 
@@ -79,19 +79,6 @@
 > Designed an interactive Power BI dashboard to visualize key business metrics including revenue trends, product performance and customer segmentation for data-driven decision making.
 
 **Tools:** `Power BI` `DAX` `Data Visualization`
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohdMaaz6229&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohdMaaz6229&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohdMaaz6229&theme=tokyonight&hide_border=true" width="60%" />
-</p>
 
 ---
 
