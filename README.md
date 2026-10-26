@@ -1,129 +1,122 @@
-<h1 align="center">Hi there, I'm Mohammad Maaz 👋</h1>
+Hi, I'm Mohammad Maaz 👋
 
-<h3 align="center">🤖 Aspiring AI/ML Engineer & Data Scientist | MCA Final Year @ IGNOU | India 🇮🇳</h3>
+Aspiring Machine Learning Engineer | Data Analyst | BI & Cloud Analytics
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohd-maaz-534012235" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/MohdMaaz6229" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=MohdMaaz6229&style=for-the-badge&color=blueviolet" />
-</p>
+I'm a BCA graduate currently pursuing my MCA, building practical skills in Data Analytics, Machine Learning, Python, and Cloud Data Engineering. I enjoy working with data, discovering patterns, building dashboards, and developing machine learning projects that solve real-world problems.
+
+I'm continuously learning and improving my skills through hands-on projects, practical exercises, and educational resources, including Krish Naik's machine learning tutorials.
 
 ---
 
-## 🙋‍♂️ About Me
+🧠 Machine Learning Learning Journey
 
-- 🎓 Pursuing **MCA (Master of Computer Applications)** from **IGNOU** — Final Year
-- 🤖 Passionate about **Artificial Intelligence, Machine Learning & Data Engineering**
-- 📊 Experienced in **SQL, Python, Power BI & Exploratory Data Analysis**
-- 🌱 Currently learning: **Machine Learning · AWS Cloud · LangChain · Apache Airflow**
-- 🎯 Goal: Settle in **Canada 🇨🇦 or Germany 🇩🇪** as an AI/ML & Data Engineer
-- 💬 Ask me about: **Python, SQL, Data Analysis, Power BI**
-- 📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/mohd-maaz-534012235)
+I'm developing my machine learning knowledge through practical learning and projects.
 
----
+- Python for Data Science
+- NumPy and Pandas for data manipulation
+- Exploratory Data Analysis (EDA)
+- Data cleaning and preprocessing
+- Data visualization and feature engineering
+- Statistics and probability fundamentals
+- Supervised Learning: Regression and Classification
+- Unsupervised Learning: Clustering and dimensionality reduction
+- Model evaluation and performance metrics
+- Scikit-learn and machine learning pipelines
+- Introduction to NLP and Deep Learning
+- Model deployment using FastAPI
 
-## 🛠️ Tech Stack
-
-### 👨‍💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🤖 AI / ML / Data Science
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### 📊 Data & BI Tools
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-
-### ☁️ Cloud & Tools (Learning)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+📚 Learning resources: Krish Naik's tutorials and hands-on machine learning practice.
 
 ---
 
-## 📌 Featured Projects
+🛠️ Technical Skills
 
-### 🛒 [E-Commerce Sales Analysis](https://github.com/MohdMaaz6229/E-commerce-Analysis-Project)
-> Analyzed large-scale e-commerce transaction data to uncover sales trends, top-performing products and regional performance patterns using Python and Jupyter Notebook.
-
-**Tools:** `Python` `Pandas` `Matplotlib` `Seaborn` `Jupyter Notebook`
-
----
-
-### 🧹 [SQL Data Cleaning Pipeline](https://github.com/MohdMaaz6229/DATA-CLEANING-SQL-PROJECT)
-> Built a robust SQL-based data cleaning pipeline to handle missing values, duplicates, inconsistent formatting and outliers in raw datasets — a critical first step in any data workflow.
-
-**Tools:** `MySQL` `SQL` `Data Wrangling`
-
----
-
-### 🔍 [Exploratory Data Analysis with MySQL](https://github.com/MohdMaaz6229/EXPLORATORY-DATA-ANALYSIS-USING-MYSQL)
-> Performed in-depth exploratory data analysis using MySQL queries to uncover patterns, correlations and statistical insights from structured datasets.
-
-**Tools:** `MySQL` `SQL` `EDA` `Data Analysis`
+Category| Technologies
+Programming| Python, SQL
+Data Analysis| Pandas, NumPy, Excel
+Visualization| Power BI, Matplotlib, Seaborn
+Machine Learning| Scikit-learn, feature engineering, model evaluation
+Databases| SQL Server, Snowflake
+Cloud| AWS S3, AWS IAM
+Data Engineering| ETL workflows, data pipelines
+Deployment| FastAPI, introductory ML deployment
+Tools| Git, GitHub, Jupyter Notebook
 
 ---
 
-### 📊 [Power BI Sales Dashboard](https://github.com/MohdMaaz6229/POWER-BI-)
-> Designed an interactive Power BI dashboard to visualize key business metrics including revenue trends, product performance and customer segmentation for data-driven decision making.
+🚀 Featured Projects
 
-**Tools:** `Power BI` `DAX` `Data Visualization`
+1. AWS + Snowflake + Power BI Analytics Pipeline
 
----
+A data analytics project combining cloud storage, data warehousing, and business intelligence.
 
-## 🏆 Certifications (In Progress)
-- 🟡 **Google Data Analytics** — Coursera *(pursuing)*
-- 🟡 **AWS Cloud Practitioner** — Amazon Web Services *(pursuing)*
-- 🟡 **Machine Learning Specialization** — Andrew Ng / Coursera *(pursuing)*
+- Worked with AWS S3 and Snowflake concepts.
+- Explored data pipeline and ETL workflows.
+- Used Power BI to develop business-focused visualizations.
 
----
+🔗 "Explore my GitHub repositories" (https://github.com/MohammadMaaz6229)
 
-## 🗺️ My 5-Year Roadmap
+2. UPI Transactions Analysis Dashboard
 
-```
-2025 ──► Complete MCA · Build ML Projects · Get AWS Certified · Clear IELTS
-2026 ──► 1st IT Job in India · 2+ years experience · German A1/B1
-2027 ──► Apply Canada Express Entry / Germany EU Blue Card
-2028 ──► Move abroad · Settle · Get PR
-2029 ──► Permanent Residency · Build international career in AI/ML
-```
+A Power BI project focused on analyzing digital payment transaction data.
 
----
+- Data exploration and preparation.
+- KPI analysis and interactive visualizations.
+- Dashboard design to communicate useful business insights.
 
-## 🌐 Currently Learning
+🔗 "Explore my GitHub repositories" (https://github.com/MohammadMaaz6229)
 
-- 🤖 Machine Learning with Scikit-learn & TensorFlow
-- ☁️ AWS Cloud (S3, Lambda, SageMaker)
-- 🔧 Data Engineering (Apache Airflow, dbt, Spark)
-- 🧠 LLMs & LangChain for AI applications
-- 🇩🇪 German Language (A1 level)
+3. Mental Health Prediction — Machine Learning
 
----
+A machine learning project exploring prediction from structured data.
 
-## 📫 Let's Connect!
+- Data preprocessing and exploratory analysis.
+- Model development using Python and machine learning tools.
+- Model evaluation and application development concepts.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/mohd-maaz-534012235" target="_blank">
-    <img src="https://img.shields.io/badge/Connect on LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/MohdMaaz6229" target="_blank">
-    <img src="https://img.shields.io/badge/Follow on GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+🔗 "Explore my GitHub repositories" (https://github.com/MohammadMaaz6229)
+
+Project descriptions reflect my project areas; see each repository for its actual implementation and results.
 
 ---
 
-<p align="center">
-  <i>"Data is the new oil — and I'm here to refine it." 🚀</i>
-</p>
+💼 Professional Background
+
+Junior Data Analyst
+
+- Data analysis and reporting.
+- SQL-based data extraction and preparation.
+- Dashboard development and visualization.
+- Identifying patterns and communicating data-driven insights.
+
+---
+
+🎯 Current Goals
+
+- Strengthen my machine learning fundamentals.
+- Build more end-to-end ML projects.
+- Improve model evaluation and feature engineering.
+- Learn more about NLP, deep learning, and deployment.
+- Develop production-oriented data and ML pipelines.
+- Prepare for Data Analyst, BI Analyst, and Machine Learning opportunities.
+
+---
+
+📜 Certifications & Learning
+
+- Google Data Analytics Professional Certificate — include once completion is confirmed.
+- Machine learning and data science learning through practical courses and tutorials.
+- Continuous practice through personal projects and GitHub repositories.
+
+---
+
+🤝 Connect With Me
+
+- GitHub: "MohammadMaaz6229" (https://github.com/MohammadMaaz6229)
+- LinkedIn: "Mohammad Maaz" (https://www.linkedin.com/in/mohammad-maaz-08691a366/)
+
+I'm open to connecting with data professionals, learning from the community, collaborating on projects, and exploring opportunities in data analytics and machine learning.
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my learning journey.
